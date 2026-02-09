@@ -1,0 +1,8 @@
+def add_items(items):
+    items.append(1)
+    return items
+
+try :
+	print(add_items(3))
+except : 
+	print("Hey There !")
